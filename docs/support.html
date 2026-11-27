@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート — 科目Bトレース</title>
+<style>
+  :root {
+    --bg: #f7f6f2; --surface: #ffffff; --line: #1b1b1c1f;
+    --text: #1b1b1c; --sub: #1b1b1c8f; --faint: #1b1b1c61; --accent: #3e6172;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111316; --surface: #1a1d21; --line: #e9e6df24;
+      --text: #e9e6df; --sub: #e9e6df96; --faint: #e9e6df5c; --accent: #82a9ba;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9; letter-spacing: .02em;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 26px; font-weight: 500; margin: 0 0 6px; letter-spacing: .06em; }
+  .lead { color: var(--sub); font-size: 14px; margin: 0 0 40px; }
+  h2 { font-size: 12px; font-weight: 600; color: var(--accent); margin: 40px 0 10px; letter-spacing: .12em; }
+  p, li { font-size: 14px; }
+  p { margin: 0 0 14px; }
+  ul { padding-left: 1.15em; margin: 0 0 16px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  footer { margin-top: 56px; color: var(--faint); font-size: 11px; border-top: 1px solid var(--line); padding-top: 18px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 40px; }
+  .row a { color: var(--text); text-decoration: none; font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; }
+  .note { color: var(--sub); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>サポート</h1>
+  <p class="lead">困ったときの窓口。</p>
+
+  <h2>よくある質問</h2>
+  <p><strong>問題が動きません。</strong><br>このアプリの問題はすべて端末の中で実行しています。コードの読み込みに失敗したときは、一度アプリを閉じて開き直してください。</p>
+  <p><strong>Pro を買ったのに応用問題が開きません。</strong><br>設定の「購入を復元」を押してください。通信できないときは、電波の届く場所でもう一度お試しください。</p>
+  <p><strong>記録はどこかに送られますか。</strong><br>送られません。端末の中だけに残ります。詳しくは<a href="privacy.html">プライバシー</a>をご覧ください。</p>
+  <p><strong>問題の追加や誤りの連絡は。</strong><br>下の窓口へお願いします。問題文・コード・解説はすべて書き下ろしで、IPA の過去問や公開サンプル問題の文面は使っていません。</p>
+
+  <h2>動作環境</h2>
+  <ul>
+    <li>iPhone（iOS 17 以上）、縦向き</li>
+    <li>iPad には対応していません</li>
+    <li>通信は、広告の表示と購入の確認にだけ使います</li>
+  </ul>
+
+  <h2>お問い合わせ</h2>
+  <p><a href="https://github.com/shodai4/fe-pseudo-trace/issues">GitHub の Issues</a> へお願いします。返信まで数日いただくことがあります。</p>
+
+  <div class="row">
+    <a href="index.html">トップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="support.html">サポート</a>
+    <a href="terms.html">利用規約</a>
+  </div>
+  <footer>最終更新 2026年11月28日　© 2026 shodai4</footer>
+</main>
+</body>
+</html>

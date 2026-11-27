@@ -1,0 +1,37 @@
+{
+  "identifier" : "F1A2B3C4",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "600",
+      "familyShareable" : false,
+      "internalID" : "7C2E9A11",
+      "localizations" : [
+        {
+          "description" : "応用 13 問のステップ実行と図解、すべての解説が開きます。",
+          "displayName" : "科目Bトレース Pro",
+          "locale" : "ja_JP"
+        }
+      ],
+      "productID" : "com.shodai4.fepseudotrace.pro",
+      "referenceName" : "Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

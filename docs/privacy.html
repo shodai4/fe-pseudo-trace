@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシー — 科目Bトレース</title>
+<style>
+  :root {
+    --bg: #f7f6f2; --surface: #ffffff; --line: #1b1b1c1f;
+    --text: #1b1b1c; --sub: #1b1b1c8f; --faint: #1b1b1c61; --accent: #3e6172;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111316; --surface: #1a1d21; --line: #e9e6df24;
+      --text: #e9e6df; --sub: #e9e6df96; --faint: #e9e6df5c; --accent: #82a9ba;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.9; letter-spacing: .02em;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 26px; font-weight: 500; margin: 0 0 6px; letter-spacing: .06em; }
+  .lead { color: var(--sub); font-size: 14px; margin: 0 0 40px; }
+  h2 { font-size: 12px; font-weight: 600; color: var(--accent); margin: 40px 0 10px; letter-spacing: .12em; }
+  p, li { font-size: 14px; }
+  p { margin: 0 0 14px; }
+  ul { padding-left: 1.15em; margin: 0 0 16px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  footer { margin-top: 56px; color: var(--faint); font-size: 11px; border-top: 1px solid var(--line); padding-top: 18px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 40px; }
+  .row a { color: var(--text); text-decoration: none; font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px; }
+  .note { color: var(--sub); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>プライバシー</h1>
+  <p class="lead">何を集め、何を集めないか。</p>
+
+  <h2>集めないもの</h2>
+  <p>アカウント登録はありません。氏名・メールアドレス・電話番号・位置情報を、このアプリが取得することはありません。</p>
+
+  <h2>端末の中に残るもの</h2>
+  <ul>
+    <li>解いた問題、確認クイズの正誤の数</li>
+    <li>コードの文字の大きさ、再生の速さ、Pro の購入状態</li>
+  </ul>
+  <p>これらは端末の UserDefaults に保存され、開発者へ送信されません。アプリを消すと一緒に消えます。設定の「学習の記録」から、いつでも消せます。</p>
+
+  <h2>購入について</h2>
+  <p>Pro の購入は Apple の App 内課金で処理されます。支払い情報は Apple が扱い、アプリは受け取りません。購入したかどうかだけを端末に控えます。</p>
+
+  <h2>広告について</h2>
+  <p>無料のとき、問題の一覧の下に Google AdMob の広告を表示します。広告の配信のために、Google が広告識別子・端末の種類・おおよその地域などの情報を取得する場合があります。取り扱いは Google のプライバシーポリシーに従います。本アプリは、他社のアプリやサイトをまたいだトラッキングの許可（ATT）を求めません。Pro を購入すると広告は表示されません。</p>
+
+  <h2>解析・外部送信</h2>
+  <p>アクセス解析の SDK は入れていません。問題のコードを実行する処理は、すべて端末の中で完結します。外部へ送る通信は、広告の読み込みと、App 内課金の確認だけです。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>この方針についてのご質問は、<a href="support.html">サポート</a>からお願いします。</p>
+
+  <div class="row">
+    <a href="index.html">トップ</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="support.html">サポート</a>
+    <a href="terms.html">利用規約</a>
+  </div>
+  <footer>最終更新 2026年11月28日　© 2026 shodai4</footer>
+</main>
+</body>
+</html>
