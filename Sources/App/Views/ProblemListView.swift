@@ -89,7 +89,6 @@ struct ProblemListView: View {
                 .font(Theme.label(11))
                 .foregroundStyle(Theme.inkFaint)
                 .lineSpacing(3)
-                .lineBreakStrategy(.pushOut)
                 .padding(.top, 2)
         }
         .padding(.top, 12)
@@ -156,7 +155,6 @@ struct ProblemListView: View {
                 .font(Theme.label(10))
                 .foregroundStyle(Theme.inkFaint)
                 .lineSpacing(4)
-                .lineBreakStrategy(.pushOut)
             Button {
                 showNotation = true
             } label: {
@@ -193,7 +191,6 @@ struct ProblemRow: View {
                     .font(Theme.label(11))
                     .foregroundStyle(Theme.inkSoft)
                     .lineLimit(1)
-                    .lineBreakStrategy(.pushOut)
             }
 
             Spacer(minLength: 6)

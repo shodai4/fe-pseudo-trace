@@ -31,7 +31,6 @@ struct QuizSheet: View {
                 .font(Theme.label(15, weight: .medium))
                 .foregroundStyle(Theme.ink)
                 .lineSpacing(4)
-                .lineBreakStrategy(.pushOut)
                 .padding(.bottom, 16)
 
             VStack(spacing: 8) {
@@ -54,7 +53,6 @@ struct QuizSheet: View {
                         .font(Theme.label(11))
                         .foregroundStyle(Theme.ink.opacity(0.8))
                         .lineSpacing(4)
-                        .lineBreakStrategy(.pushOut)
                 }
                 .padding(.top, 14)
             }

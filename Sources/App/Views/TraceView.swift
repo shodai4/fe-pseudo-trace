@@ -113,7 +113,6 @@ struct TraceView: View {
             Text(problem.summary)
                 .font(Theme.label(11))
                 .foregroundStyle(Theme.inkSoft)
-                .lineBreakStrategy(.pushOut)
         }
     }
 
@@ -226,7 +225,6 @@ struct TraceView: View {
                 .font(Theme.label(12))
                 .foregroundStyle(Theme.ink.opacity(0.88))
                 .lineSpacing(5)
-                .lineBreakStrategy(.pushOut)
             HStack(spacing: 10) {
                 Text("確認クイズ")
                     .font(Theme.mono(9))
@@ -366,7 +364,6 @@ struct ProLockedView: View {
                     .font(Theme.label(12))
                     .foregroundStyle(Theme.inkSoft)
                     .lineSpacing(4)
-                    .lineBreakStrategy(.pushOut)
 
                 Hairline().padding(.vertical, 6)
 
@@ -410,7 +407,6 @@ struct ProLockedView: View {
                         .font(Theme.label(11))
                         .foregroundStyle(Theme.inkSoft)
                         .lineSpacing(4)
-                        .lineBreakStrategy(.pushOut)
                 }
 
                 Button("購入を復元") {
@@ -429,7 +425,6 @@ struct ProLockedView: View {
                     .font(Theme.label(10))
                     .foregroundStyle(Theme.inkFaint)
                     .lineSpacing(4)
-                    .lineBreakStrategy(.pushOut)
                     .padding(.top, 6)
             }
             .padding(20)
@@ -447,7 +442,6 @@ struct ProLockedView: View {
             Text(text)
                 .font(Theme.label(11))
                 .foregroundStyle(Theme.ink.opacity(0.85))
-                .lineBreakStrategy(.pushOut)
         }
     }
 }

@@ -192,7 +192,6 @@ struct NotationSheet: View {
                         .font(Theme.label(11))
                         .foregroundStyle(Theme.inkSoft)
                         .lineSpacing(4)
-                        .lineBreakStrategy(.pushOut)
 
                     ForEach(rows) { row in
                         VStack(alignment: .leading, spacing: 5) {
@@ -212,7 +211,6 @@ struct NotationSheet: View {
                                 .font(Theme.label(11))
                                 .foregroundStyle(Theme.ink.opacity(0.78))
                                 .lineSpacing(3)
-                                .lineBreakStrategy(.pushOut)
                         }
                     }
                 }
