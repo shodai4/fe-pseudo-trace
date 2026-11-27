@@ -67,8 +67,31 @@ xcodebuild archive \
   CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
   CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 
-echo "== 埋め込みフレームワークに仮署名"
 APP_PATH="$ARCHIVE/Products/Applications/${APP_NAME}.app"
+
+echo "== 埋め込みフレームワークの版番号を点検"
+# 埋め込みフレームワークの Info.plist に CFBundleShortVersionString が無いと
+# アップロード時に ITMS 90057 で止まる。生成 Info.plist から欠けていたら補う。
+if [ -d "$APP_PATH/Frameworks" ]; then
+  for item in "$APP_PATH"/Frameworks/*; do
+    [ -e "$item" ] || continue
+    FW_INFO="$item/Info.plist"
+    if [ ! -f "$FW_INFO" ]; then
+      echo "WARNING: Info.plist が無い: $(basename "$item")"
+      continue
+    fi
+    if ! /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$FW_INFO" >/dev/null 2>&1; then
+      /usr/libexec/PlistBuddy -c "Add :CFBundleShortVersionString string 1.0" "$FW_INFO"
+      echo "CFBundleShortVersionString を補いました: $(basename "$item")"
+    fi
+    if ! /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$FW_INFO" >/dev/null 2>&1; then
+      /usr/libexec/PlistBuddy -c "Add :CFBundleVersion string $BUILD_NUMBER" "$FW_INFO"
+      echo "CFBundleVersion を補いました: $(basename "$item")"
+    fi
+  done
+fi
+
+echo "== 埋め込みフレームワークに仮署名"
 if [ -d "$APP_PATH/Frameworks" ]; then
   for item in "$APP_PATH"/Frameworks/*; do
     [ -e "$item" ] || continue
@@ -124,6 +147,9 @@ for item in "$CHECK_DIR/Payload/${APP_NAME}.app/Frameworks"/*; do
   [ -e "$item" ] || continue
   echo "--- $(basename "$item")"
   /usr/bin/codesign -dv "$item" 2>&1 | grep -E "Authority|Signature|TeamIdentifier" || true
+  # アップロード前に版番号の欠けを確実に弾く（ITMS 90057 の再発防止）。
+  /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$item/Info.plist" >/dev/null
+  /usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$item/Info.plist" >/dev/null
 done
 
 echo "== Upload to TestFlight"
